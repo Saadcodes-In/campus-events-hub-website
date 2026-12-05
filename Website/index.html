@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Campus Events Hub — FAST NUCES. Discover upcoming university events, academic symposia, hackathons, sports tournaments and student societies.">
+  <title>Campus Events Hub | FAST NUCES</title>
+
+  <!-- Prevent Theme Flash -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('hiu_theme_preference');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    });
+  </script>
+
+  <!-- Google Fonts (Poppins & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome 6.6.0 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- 
+       SECTION 1: NAVIGATION BAR
+   -->
+  <nav class="navbar navbar-expand-lg hiu-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="/home/saad/Downloads/iict_project/Website/images/logo.png"  width="20" height="20">
+        <div class="brand-text">
+          <span class="brand-title">CAMPUS EVENTS <span>HUB</span></span>
+          <span class="brand-sub">FAST NUCES</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMainContent" aria-controls="navbarMainContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMainContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="news.html">Department News</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="events.html">Upcoming Events</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="societies.html">Clubs & Societies</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="resources.html">Resource Center</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Theme Mode Switcher -->
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle dark/light mode" title="Switch Theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+          <!-- My Registrations Ticket Vault -->
+          <button type="button" class="btn btn-hiu-secondary view-my-registrations-btn">
+            <i class="fa-solid fa-ticket-simple"></i>
+            
+          </button>
+
+          <!-- Quick Action Button -->
+          <a href="contact.html#proposal-form" class="btn btn-hiu-primary d-none d-sm-inline-flex">
+            <i class="fa-solid fa-plus-circle"></i>
+            
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 
+       SECTION 2: HERO SECTION
+       -->
+  <header class="hero-wrapper position-relative">
+    <!-- Decorative Floating Shapes -->
+    <div class="floating-shape shape-1" ></div>
+    <div class="floating-shape shape-2" ></div>
+    <div class="floating-shape shape-3" ></div>
+
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="section-badge">
+            <span class="live-pulse-dot"></span> Official Campus Event Portal
+          </div>
+          <h1 class="hero-headline">
+            Your Campus.<br>
+            Your Community.<br>
+            <span class="highlight-gradient">Your Events.</span>
+          </h1>
+          <p class="hero-subtext">
+           Discover exciting opportunities, connect with student communities and experience everything happening at FAST NUCES. From competitive programming hackathons to campus sports galas, your FASTian journey begins here.
+          </p>
+          <div class="hero-actions d-flex flex-wrap gap-3">
+            <a href="events.html" class="btn btn-hiu-primary btn-lg">
+              <i class="fa-solid fa-compass me-1"></i> Explore Events
+            </a>
+            <a href="contact.html#proposal-form" class="btn btn-hiu-secondary btn-lg">
+              <i class="fa-regular fa-paper-plane me-1"></i> Submit an Event
+            </a>
+          </div>
+
+          <!-- Quick Event Metric Highlights -->
+          <div class="d-flex align-items-center gap-4 mt-4 pt-3 border-top border-light-subtle">
+            <div>
+              <div class="fw-bold fs-4 text-purple">120+</div>
+              <div class="small text-secondary">Annual Events</div>
+            </div>
+            <div class="vr opacity-25"></div>
+            <div>
+              <div class="fw-bold fs-4 text-coral">12+</div>
+              <div class="small text-secondary">Active Societies</div>
+            </div>
+            <div class="vr opacity-25"></div>
+            <div>
+              <div class="fw-bold fs-4 text-yellow-dark">4,500+</div>
+              <div class="small text-secondary">Student Attendees</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="hero-image-card">
+            <img src="/home/saad/Downloads/iict_project/Website/images/campus/main.jpeg" alt="FAST NUCES Students at an Event" >
+            <div class="hero-floating-stat">
+              <i class="fa-solid fa-trophy"></i>
+              <div>
+                <div class="stat-number">Ranked in top 10 universities of pakistan</div>
+                <div class="stat-label">One of top universities</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 
+       SECTION 3: NEXT BIG EVENT (FLAGSHIP COUNTDOWN)
+  -->
+  <section class="py-5 bg-surface-alt reveal-on-scroll" id="featured-countdown-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-badge"><i class="fa-solid fa-stopwatch me-1"></i> Don't Miss Out</span>
+        <h2 class="section-title">The Next Big Campus Event</h2>
+        <p class="section-subtitle">Mark your calendar for FAST NUCES’s most anticipated computing and tech summit.</p>
+      </div>
+
+      <div class="featured-countdown-card glow-on-hover">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-5">
+            <div class="position-relative h-100 min-vh-25">
+              <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1000&q=80" alt="FAST Annual Global Tech & Innovation Summit" class="w-100 h-100 object-fit-cover" style="min-height: 340px;">
+              <span class="event-badge badge-academic m-3">Flagship Academic</span>
+            </div>
+          </div>
+          <div class="col-lg-7 p-4 p-md-5">
+            <div class="d-flex flex-wrap align-items-center gap-3 text-secondary small mb-2">
+              <span><i class="fa-regular fa-calendar text-coral me-1"></i> December 18, 2026</span>
+              <span><i class="fa-regular fa-clock text-purple me-1"></i> 09:30 AM – 05:00 PM</span>
+              <span><i class="fa-solid fa-location-dot text-yellow-dark me-1"></i> Grand Auditorium</span>
+            </div>
+
+            <h3 class="fw-bold mb-3 fs-2 text-primary">FAST NUCES National Tech & Innovation Summit 2026</h3>
+            <p class="text-secondary mb-4">
+              Gathering pioneering developers, AI researchers, and student innovators across all FAST campuses. Featuring keynote lectures on quantum computing, live autonomous robotics showcases, and competitive speed programming challenges.
+            </p>
+
+            <!-- Live Countdown Display -->
+            <div id="event-countdown-container">
+              <div class="countdown-box-wrapper">
+                <div class="countdown-unit">
+                  <span class="countdown-number" id="countdown-days">00</span>
+                  <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-unit">
+                  <span class="countdown-number" id="countdown-hours">00</span>
+                  <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-unit">
+                  <span class="countdown-number" id="countdown-minutes">00</span>
+                  <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-unit">
+                  <span class="countdown-number" id="countdown-seconds">00</span>
+                  <span class="countdown-label">Seconds</span>
+                </div>
+              </div>
+              <div id="countdown-status-message" class="mb-4"></div>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <button type="button" class="btn btn-hiu-primary btn-lg register-event-btn" data-id="ev-1">
+                <i class="fa-solid fa-ticket me-1"></i> Register for Summit
+              </button>
+              <button type="button" class="btn btn-hiu-secondary btn-lg view-event-btn" data-id="ev-1">
+                <i class="fa-solid fa-circle-info me-1"></i> View Agenda
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 
+       SECTION 4: EXPLORE BY CATEGORY
+  -->
+  <section class="py-5 my-3 reveal-on-scroll">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-badge"><i class="fa-solid fa-layer-group me-1"></i> Event Categories</span>
+        <h2 class="section-title">Explore Campus Life by Category</h2>
+        <p class="section-subtitle">Whatever your passion or field of study, there is always an opportunity to learn, celebrate, compete, and advance at FAST NUCES.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- 1. Academic -->
+        <div class="col-lg-3 col-md-6">
+          <a href="events.html?category=academic" class="category-card cat-card-academic">
+            <div class="category-icon-wrapper">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3 class="text-primary">Academic</h3>
+            <p>Conferences, research symposiums, robotics hackathons, and guest lectures with renowned global scholars.</p>
+            <div class="category-link-text text-primary">
+              <span>View Academic Events</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </div>
+
+        <!-- 2. Cultural -->
+        <div class="col-lg-3 col-md-6">
+          <a href="events.html?category=cultural" class="category-card cat-card-cultural">
+            <div class="category-icon-wrapper">
+              <i class="fa-solid fa-masks-theater"></i>
+            </div>
+            <h3 class="text-primary">Cultural</h3>
+            <p>Annual music festivals, dramatic stage plays, fine art galleries, open mic sessions, and multicultural food fiestas.</p>
+            <div class="category-link-text text-primary">
+              <span>View Cultural Events</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </div>
+
+        <!-- 3. Sports -->
+        <div class="col-lg-3 col-md-6">
+          <a href="events.html?category=sports" class="category-card cat-card-sports">
+            <div class="category-icon-wrapper">
+              <i class="fa-solid fa-volleyball"></i>
+            </div>
+            <h3 class="text-primary">Sports</h3>
+            <p>Varsity football tournaments, 3v3 basketball leagues, track and field championships, and campus esports LAN parties.</p>
+            <div class="category-link-text text-primary">
+              <span>View Sports Events</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </div>
+
+        <!-- 4. Career -->
+        <div class="col-lg-3 col-md-6">
+          <a href="events.html?category=career" class="category-card cat-card-career">
+            <div class="category-icon-wrapper">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <h3 class="text-primary">Career</h3>
+            <p>Mega recruitment fairs, alumni mentorship mixers, tech resume critiques, and interview preparation workshops.</p>
+            <div class="category-link-text text-primary">
+              <span>View Career Events</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========================================================================
+       SECTION 6: LATEST ANNOUNCEMENTS
+       ========================================================================= -->
+  <section class="py-5 reveal-on-scroll">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
+        <div>
+          <span class="section-badge"><i class="fa-solid fa-bullhorn me-1"></i> Department News</span>
+          <h2 class="section-title mb-1">Latest Department Announcements</h2>
+          <p class="section-subtitle ms-0 mb-0">Stay informed on policy updates, schedules, and society registrations.</p>
+        </div>
+        <a href="news.html" class="btn btn-hiu-secondary mt-3 mt-md-0">
+          <span>Go to News Center</span>
+          <i class="fa-solid fa-arrow-right ms-1"></i>
+        </a>
+      </div>
+
+      <div class="row g-4">
+        <!-- Announcement 1 -->
+        <div class="col-lg-4 col-md-6">
+          <article class="news-card">
+            <div class="news-date">
+              <i class="fa-regular fa-clock"></i> Published Nov 04, 2026
+            </div>
+            <h3 class="news-title">FAST Fiesta & Cultural Week 2026 Dates Announced</h3>
+            <p class="news-body">
+              The Directorate of Student Affairs has officially confirmed dates for FAST Fiesta. Auditions for stage drama, musical acts, and food stalls are now open across all campus auditoriums.
+            </p>
+            <a href="news.html#announcement-cultural" class="news-link">
+              <span>Read Full Announcement</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+        </div>
+
+        <!-- Announcement 2 -->
+        <div class="col-lg-4 col-md-6">
+          <article class="news-card">
+            <div class="news-date">
+              <i class="fa-regular fa-clock"></i> Published Nov 02, 2026
+            </div>
+            <h3 class="news-title">Intramural Sports Week Team Registrations Open</h3>
+            <p class="news-body">
+              Department team rosters for football, volleyball, and basketball are now open. Team captains must submit verified player rosters and equipment requisitions before the deadline.
+            </p>
+            <a href="news.html#announcement-sports" class="news-link">
+              <span>Read Full Announcement</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+        </div>
+
+        <!-- Announcement 3 -->
+        <div class="col-lg-4 col-md-6">
+          <article class="news-card">
+            <div class="news-date">
+              <i class="fa-regular fa-clock"></i> Published Oct 29, 2026
+            </div>
+            <h3 class="news-title">Spring Career Fair: Employer Registration & Resume Vetting</h3>
+            <p class="news-body">
+              Over 85 multinational partners have finalized corporate exhibition booths. The Career Advancement Center is offering complimentary pre-event resume critiques for all graduating seniors.
+            </p>
+            <a href="news.html#announcement-career" class="news-link">
+              <span>Read Full Announcement</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION 7: CALL TO ACTION BANNER
+       ========================================================================= -->
+  <section class="py-5 reveal-on-scroll">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-shape-bg"></div>
+        <div class="row align-items-center position-relative z-2">
+          <div class="col-lg-8">
+            <span class="badge bg-white text-navy px-3 py-2 rounded-pill font-heading fw-bold mb-3">
+              <i class="fa-solid fa-lightbulb text-yellow me-1"></i> Student Event Organization
+            </span>
+            <h2>Have an amazing idea for a FAST event?</h2>
+            <p class="mb-4 mb-lg-0">
+              Bring your ideas to life. Submit your proposal to the FAST Student Affairs Directorate and gain access to university grants, campus auditoriums, computer labs, and promotion support.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="contact.html#proposal-form" class="btn btn-hiu-coral btn-lg">
+              <i class="fa-solid fa-paper-plane me-1"></i> Submit Your Proposal
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION 8: FOOTER
+       ========================================================================= -->
+  <footer class="hiu-footer">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Col 1: University Brand -->
+        <div class="col-lg-4 col-md-6">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="/home/saad/Downloads/iict_project/Website/images/logo.png" alt="FAST NUCES Logo" width="38" height="38">
+            <span class="fw-bold fs-5 text-white">FAST NUCES</span>
+          </div>
+          <p class="small text-secondary mb-3">
+            Campus Events Hub is the central institutional gateway for extracurricular discovery, hackathons, academic forums, student societies, and event reservations at FAST NUCES.
+          </p>
+          <div class="footer-disclaimer-box">
+            <i class="fa-solid fa-circle-info text-yellow me-1"></i>
+            
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right small"></i> Home</a></li>
+            <li><a href="news.html"><i class="fa-solid fa-chevron-right small"></i> Department News</a></li>
+            <li><a href="events.html"><i class="fa-solid fa-chevron-right small"></i> Upcoming Events</a></li>
+            <li><a href="societies.html"><i class="fa-solid fa-chevron-right small"></i> Clubs & Societies</a></li>
+            <li><a href="resources.html"><i class="fa-solid fa-chevron-right small"></i> Resource Center</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right small"></i> Contact & Proposals</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Event Categories -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h5>Categories</h5>
+          <ul class="footer-links">
+            <li><a href="events.html?category=academic"><i class="fa-solid fa-book-open small text-primary"></i> Academic</a></li>
+            <li><a href="events.html?category=cultural"><i class="fa-solid fa-palette small text-coral"></i> Cultural</a></li>
+           
+            
+            <li><a href="resources.html#faq"><i class="fa-solid fa-circle-question small"></i> Event FAQs</a></li>
+            <li><a href="resources.html#downloadable-forms"><i class="fa-solid fa-file-arrow-down small"></i> Official Forms</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact Info -->
+        <div class="col-lg-4 col-md-6">
+          <h5>Event Department</h5>
+          <ul class="footer-contact-info">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>FAST NUCES, Student Activity Center (SAC Suite 204), Main Campus</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <span>events@nu.edu.pk &nbsp;|&nbsp; info@nu.edu.pk</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <span>+1 (555) 349-2026 (Ext. 401)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-clock"></i>
+              <span>Office Hours: Mon-Fri, 08:30 AM - 05:30 PM</span>
+            </li>
+          </ul>
+
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/fast.isb.official/?hl=en" class="footer-social-btn" aria-label="FAST NUCES on Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://pk.linkedin.com/company/fastnuislamabadofficial" class="footer-social-btn" aria-label="FAST NUCES on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://x.com/FastNU_Official" class="footer-social-btn" aria-label="FAST NUCES on X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 FAST NUCES. All rights reserved.
+        </div>
+        <div class="d-flex gap-3">
+          <a href="resources.html#event-rules" class="text-secondary small">Campus Event Rules</a>
+          <a href="resources.html#venue-booking" class="text-secondary small">Venue Reservation</a>
+          <a href="contact.html" class="text-secondary small">Security Clearance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODALS: EVENT DETAILS, REGISTRATION, MY TICKETS
+       ========================================================================= -->
+
+  <!-- 1. Event Details Modal -->
+  <div class="modal fade" id="eventDetailsModal" tabindex="-1" aria-labelledby="eventDetailsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div class="d-flex align-items-center gap-2">
+            <span id="eventModalBadge" class="badge bg-primary">Event</span>
+            <h5 class="modal-title m-0" id="eventDetailsModalLabel">Event Title</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3 rounded overflow-hidden" style="max-height: 320px;">
+            <img id="eventModalImage" src="" alt="Event Photograph" class="w-100 object-fit-cover" style="height: 300px;">
+          </div>
+          <div class="row g-3 bg-surface-alt p-3 rounded mb-3 border">
+            <div class="col-sm-6">
+              <div class="small text-muted"><i class="fa-regular fa-calendar text-coral me-1"></i> Date:</div>
+              <div class="fw-bold" id="eventModalDate">-</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="small text-muted"><i class="fa-regular fa-clock text-purple me-1"></i> Time:</div>
+              <div class="fw-bold" id="eventModalTime">-</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="small text-muted"><i class="fa-solid fa-location-dot text-yellow-dark me-1"></i> Venue:</div>
+              <div class="fw-bold" id="eventModalVenue">-</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="small text-muted"><i class="fa-solid fa-user-tie text-primary me-1"></i> Organizer:</div>
+              <div class="fw-bold" id="eventModalOrganizer">-</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="small text-muted"><i class="fa-solid fa-chair text-success me-1"></i> Capacity / Seats:</div>
+              <div id="eventModalSeats" class="small">-</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="small text-muted"><i class="fa-solid fa-hourglass-end text-danger me-1"></i> Registration Deadline:</div>
+              <div class="fw-bold text-danger" id="eventModalDeadline">-</div>
+            </div>
+          </div>
+          <h6 class="fw-bold text-primary mb-2">Event Overview & Description</h6>
+          <p id="eventModalDesc" class="text-secondary leading-relaxed">-</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-hiu-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-hiu-primary" id="eventModalRegisterBtn">
+            <i class="fa-solid fa-ticket me-1"></i> Proceed to Registration
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Event Registration Modal -->
+  <div class="modal fade" id="eventRegistrationModal" tabindex="-1" aria-labelledby="regModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="regModalLabel">
+            <i class="fa-solid fa-id-card text-purple me-1"></i> Event Registration Form
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div id="regAlertContainer"></div>
+
+          <form id="eventRegistrationForm" novalidate>
+            <div class="mb-3">
+              <label for="regEventSelect" class="form-label">Selected Event *</label>
+              <select class="form-select" id="regEventSelect" required>
+                <!-- Filled via js/registration.js -->
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="regFullName" class="form-label">Student Full Name *</label>
+              <input type="text" class="form-control" id="regFullName" placeholder="e.g. Alex Morgan" required>
+            </div>
+
+            <div class="row g-2 mb-3">
+              <div class="col-md-6">
+                <label for="regEmail" class="form-label">University Email *</label>
+                <input type="email" class="form-control" id="regEmail" placeholder="alex@nu.edu.pk" required>
+              </div>
+              <div class="col-md-6">
+                <label for="regStudentId" class="form-label">Student ID *</label>
+                <input type="text" class="form-control" id="regStudentId" placeholder="	22K-1234" required>
+              </div>
+            </div>
+
+            <div class="row g-2 mb-3">
+              <div class="col-md-6">
+                <label for="regDepartment" class="form-label">Department *</label>
+                <select class="form-select" id="regDepartment" required>
+                  <option value="" disabled selected>-- Select Faculty --</option>
+                  <option value="Computer Science & Engineering">Computer Science & Engineering</option>
+                  <option value="Business Administration">Business Administration</option>
+                  <option value="Life & Biomedical Sciences">Life & Biomedical Sciences</option>
+                  <option value="Humanities & Social Sciences">Humanities & Social Sciences</option>
+                  <option value="Law & Global Governance">Law & Global Governance</option>
+                  <option value="Arts, Media & Design">Arts, Media & Design</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="regPhone" class="form-label">Contact Number *</label>
+                <input type="tel" class="form-control" id="regPhone" placeholder="+1 (555) 019-2834" required>
+              </div>
+            </div>
+
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" id="regAgreement" checked required>
+              <label class="form-check-label small text-secondary" for="regAgreement">
+                I agree to the FAST NUCES Campus Event Code of Conduct and confirm my attendance.
+              </label>
+            </div>
+
+            <div class="d-grid mt-4">
+              <button type="submit" class="btn btn-hiu-primary btn-lg">
+                <i class="fa-solid fa-check-circle me-1"></i> Confirm Registration
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Registration Success Modal -->
+  <div class="modal fade" id="registrationSuccessModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body text-center p-4">
+          <div class="mb-3 text-success">
+            <i class="fa-solid fa-circle-check fa-4x animate-bounce"></i>
+          </div>
+          <h4 class="fw-bold mb-1">Registration Confirmed!</h4>
+          <p class="text-secondary small mb-3">Your entry ticket has been issued and stored in browser memory.</p>
+
+          <div class="p-3 bg-surface-alt rounded border mb-3 text-start">
+            <div class="d-flex justify-content-between align-items-center mb-2 pb-2 border-bottom">
+              <span class="small text-muted">Ticket Reference:</span>
+              <span class="badge bg-purple text-white font-monospace fs-6" id="successRefNumber">FAST-REG-2026-00000</span>
+            </div>
+            <div class="mb-1">
+              <span class="small text-muted">Attendee:</span>
+              <strong id="successStudentName" class="d-block text-primary">-</strong>
+            </div>
+            <div class="mb-1">
+              <span class="small text-muted">Student ID:</span>
+              <span id="successStudentID" class="font-monospace text-secondary">-</span>
+            </div>
+            <div class="mb-1">
+              <span class="small text-muted">Event:</span>
+              <strong id="successEventTitle" class="d-block text-primary">-</strong>
+            </div>
+            <div class="mb-1">
+              <span class="small text-muted">Date & Time:</span>
+              <span id="successEventDate" class="text-secondary small d-block">-</span>
+            </div>
+            <div>
+              <span class="small text-muted">Venue:</span>
+              <span id="successEventVenue" class="text-secondary small d-block">-</span>
+            </div>
+          </div>
+
+          <div class="d-flex gap-2 justify-content-center">
+            <button type="button" class="btn btn-hiu-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-hiu-primary" onclick="window.print()">
+              <i class="fa-solid fa-print me-1"></i> Print Ticket
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. "My Registrations" Vault Modal -->
+  <div class="modal fade" id="myRegistrationsModal" tabindex="-1" aria-labelledby="myRegModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="myRegModalLabel">
+            <i class="fa-solid fa-ticket-simple text-purple me-1"></i> My Registered Event Tickets
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="alert alert-info py-2 px-3 small d-flex align-items-center gap-2 mb-3">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>Showing confirmed registrations stored in this browser. You can present this reference code at venue check-in.</span>
+          </div>
+          <div id="myRegistrationsList">
+            <!-- Populated via js/registration.js -->
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-hiu-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom Scripts -->
+  <script src="js/theme.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/events.js"></script>
+  <script src="js/registration.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

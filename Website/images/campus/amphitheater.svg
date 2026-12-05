@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+      
+        <rect width="800" height="500" fill="#0B132B"/>
+        <circle cx="700" cy="90" r="40" fill="#FFC857" opacity="0.9"/>
+        <path d="M100 450 Q400 350 700 450" stroke="#FF6B6B" stroke-width="8" fill="none"/>
+        <path d="M150 400 Q400 310 650 400" stroke="#FFC857" stroke-width="8" fill="none"/>
+        <path d="M200 350 Q400 270 600 350" stroke="#6D4AFF" stroke-width="8" fill="none"/>
+        <ellipse cx="400" cy="260" rx="140" ry="40" fill="#1C2541" stroke="#48CAE4" stroke-width="4"/>
+        <text x="400" y="268" font-family="Poppins, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ACOUSTIC CENTRAL SHELL</text>
+    
+      <rect x="30" y="30" width="340" height="60" rx="12" fill="rgba(0,0,0,0.6)" backdrop-filter="blur(8px)"/>
+      <text x="50" y="55" font-family="Poppins, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Starlight Open-Air Amphitheater</text>
+      <text x="50" y="75" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#FF6B6B">Capacity: 800 Seats</text>
+    </svg>

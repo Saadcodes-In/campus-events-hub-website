@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resource Center — FAST NUCES. Venue booking guides, campus event rules, downloadable official forms, and event FAQs.">
+  <title>Resource Center | Campus Events Hub - FAST NUCES</title>
+
+  <!-- Prevent Theme Flash -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('hiu_theme_preference');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome 6.6.0 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       NAVIGATION BAR
+       ========================================================================= -->
+  <nav class="navbar navbar-expand-lg hiu-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="/home/saad/Downloads/iict_project/Website/images/logo.png"  width="30" height="30">
+        <div class="brand-text">
+          <span class="brand-title">CAMPUS EVENTS <span>HUB</span></span>
+          <span class="brand-sub">FAST NUCES</span>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMainContent" aria-controls="navbarMainContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMainContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="news.html">Department News</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="events.html">Upcoming Events</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="societies.html">Clubs & Societies</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="resources.html">Resource Center</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Theme Mode Switcher -->
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle dark/light mode" title="Switch Theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+          <!-- My Registrations Ticket Vault -->
+          <button type="button" class="btn btn-hiu-secondary view-my-registrations-btn">
+            <i class="fa-solid fa-ticket-simple"></i>
+            
+          </button>
+
+          <!-- Quick Action Button -->
+          <a href="contact.html#proposal-form" class="btn btn-hiu-primary d-none d-sm-inline-flex">
+            <i class="fa-solid fa-plus-circle"></i>
+            
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================================================================
+       SECTION 1: PAGE INTRODUCTION
+       ========================================================================= -->
+  <header class="py-5 bg-surface-alt border-bottom position-relative overflow-hidden">
+    <div class="container py-4 text-center">
+      <span class="section-badge"><i class="fa-solid fa-folder-open me-1"></i> Organizer Knowledge Base</span>
+      <h1 class="section-title">Everything You Need to Get Started.</h1>
+      <p class="section-subtitle">
+        Your complete operational toolkit for reserving campus venues, complying with university event safety rules, downloading official paperwork, and getting your questions answered.
+      </p>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+
+      <!-- =========================================================================
+           SECTION 2: BOOTSTRAP 5 TABS NAVIGATION
+           ========================================================================= -->
+      <div class="text-center mb-5 reveal-on-scroll">
+        <ul class="nav nav-pills resource-nav-pills justify-content-center" id="resourceTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="venue-tab" data-bs-toggle="pill" data-bs-target="#venue-booking" type="button" role="tab" aria-controls="venue-booking" aria-selected="true">
+              <i class="fa-solid fa-building-columns me-2"></i>Venue Booking
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="rules-tab" data-bs-toggle="pill" data-bs-target="#event-rules" type="button" role="tab" aria-controls="event-rules" aria-selected="false">
+              <i class="fa-solid fa-shield-halved me-2"></i>Event Rules & Safety
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="forms-tab" data-bs-toggle="pill" data-bs-target="#downloadable-forms" type="button" role="tab" aria-controls="downloadable-forms" aria-selected="false">
+              <i class="fa-solid fa-file-pdf me-2"></i>Downloadable Forms
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="faq-tab" data-bs-toggle="pill" data-bs-target="#faq" type="button" role="tab" aria-controls="faq" aria-selected="false">
+              <i class="fa-solid fa-circle-question me-2"></i>Frequently Asked Questions
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <!-- TAB CONTENT PANES -->
+      <div class="tab-content" id="resourceTabsContent">
+
+        <!-- =====================================================================
+             TAB 1: VENUE BOOKING
+             ===================================================================== -->
+        <div class="tab-pane fade show active" id="venue-booking" role="tabpanel" aria-labelledby="venue-tab">
+          <div class="row g-4 mb-5">
+            <div class="col-lg-12">
+              <div class="p-4 bg-surface rounded border shadow-sm mb-4">
+                <h3 class="h4 fw-bold text-primary mb-2">Campus Facilities & Space Reservation Protocol</h3>
+                <p class="text-secondary mb-0">
+                  FAST NUCES provides state-of-the-art facilities equipped with professional acoustic engineering, high-lumen projection, and broadcast recording. All venues must be reserved at least <strong>10 working days</strong> in advance through the Student Affairs portal.
+                </p>
+              </div>
+            </div>
+
+            <!-- Venue 1: Grand Auditorium -->
+            <div class="col-lg-6">
+              <div class="card bg-surface border shadow-sm h-100 overflow-hidden">
+                <img src="/home/saad/Downloads/iict_project/Website/images/campus/auditorium.jpeg" class="card-img-top" alt="Grand Auditorium" style="height: 240px; object-fit: cover;">
+                <div class="card-body p-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-primary text-white font-heading">Indoor Stage</span>
+                    <span class="text-purple fw-bold small"><i class="fa-solid fa-chair me-1"></i> 1,200 Seats</span>
+                  </div>
+                  <h4 class="fw-bold mb-2">Grand Auditorium</h4>
+                  <p class="small text-secondary mb-3">
+                    Flagship theater featuring Dolby 7.1 surround sound, motorized motorized theatrical fly-bars, 4K Barco laser projector, and green rooms.
+                  </p>
+                  <ul class="small text-secondary ps-3 mb-4">
+                    <li><strong>AV Systems:</strong> 24-channel digital soundboard, 8 wireless microphones, DMX stage lighting.</li>
+                    <li><strong>Booking Requirement:</strong> Faculty Advisor endorsement + Facilities crew approval.</li>
+                    <li><strong>Usage Window:</strong> Mon–Sat: 08:00 AM – 10:00 PM.</li>
+                  </ul>
+                  <a href="contact.html#proposal-form" class="btn btn-sm btn-hiu-primary w-100">
+                    <i class="fa-solid fa-calendar-plus me-1"></i> Request Auditorium in Proposal
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Venue 2: Open-Air Amphitheater -->
+            <div class="col-lg-6">
+              <div class="card bg-surface border shadow-sm h-100 overflow-hidden">
+                <img src="images/campus/amphitheater.svg" class="card-img-top" alt="Starlight Open-Air Amphitheater" style="height: 240px; object-fit: cover;">
+                <div class="card-body p-4">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-coral text-white font-heading">Outdoor Amphitheater</span>
+                    <span class="text-coral fw-bold small"><i class="fa-solid fa-chair me-1"></i> 800 Seats</span>
+                  </div>
+                  <h4 class="fw-bold mb-2">Starlight Open-Air Amphitheater</h4>
+                  <p class="small text-secondary mb-3">
+                    Semi-circular stone amphitheater engineered with an acoustic parabolic sound shell, surrounding tree canopy, and illuminated perimeter walkway.
+                  </p>
+                  <ul class="small text-secondary ps-3 mb-4">
+                    <li><strong>AV Systems:</strong> Weather-resistant line array speakers, ambient floodlights, stage rigging.</li>
+                    <li><strong>Sound Curfew:</strong> Outdoor amplified sound strictly capped at 85 dB and concludes by 10:30 PM.</li>
+                    <li><strong>Rain Contingency:</strong> Organizers must list Grand Auditorium or Hall B as weather backup.</li>
+                  </ul>
+                  <a href="contact.html#proposal-form" class="btn btn-sm btn-hiu-primary w-100">
+                    <i class="fa-solid fa-calendar-plus me-1"></i> Request Amphitheater in Proposal
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Venue 3: Olympic Sports Complex -->
+            <div class="col-lg-4 col-md-6">
+              <div class="card bg-surface border shadow-sm h-100 overflow-hidden">
+                <img src="/home/saad/Downloads/iict_project/Website/images/campus/sports.jpeg" class="card-img-top" alt="Olympic Sports Complex" style="height: 180px; object-fit: cover;">
+                <div class="card-body p-3">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-warning text-dark font-heading">Athletics Arena</span>
+                    <span class="text-warning fw-bold small">2,500 Spectators</span>
+                  </div>
+                  <h5 class="fw-bold mb-1">Olympic Sports Complex</h5>
+                  <p class="small text-secondary mb-2">All-weather synthetic turf, 400m Olympic running track, and dual-court indoor arena with electronic scoreboards.</p>
+                  <span class="badge bg-surface-alt text-secondary border small">Requires Athletic Dept Clearance</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Venue 4: Innovation Hall -->
+            <div class="col-lg-4 col-md-6">
+              <div class="card bg-surface border shadow-sm h-100 overflow-hidden">
+                <img src="/home/saad/Downloads/iict_project/Website/images/campus/room.jpeg" class="card-img-top" alt="Silicon Innovation Hall" style="height: 180px; object-fit: cover;">
+                <div class="card-body p-3">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-primary text-white font-heading">Exhibition Space</span>
+                    <span class="text-primary fw-bold small">600 Attendees</span>
+                  </div>
+                  <h5 class="fw-bold mb-1">Silicon Innovation Hall</h5>
+                  <p class="small text-secondary mb-2">High-ceiling exhibition floor with modular 10x10 booth dividers, 10Gbps dedicated fiber internet, and 3-phase power drops.</p>
+                  <span class="badge bg-surface-alt text-secondary border small">Ideal for Career Fairs & Hackathons</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Venue 5: Executive Seminar Suite C -->
+            <div class="col-lg-4 col-md-6">
+              <div class="card bg-surface border shadow-sm h-100 overflow-hidden">
+                <img src="/home/saad/Downloads/iict_project/Website/images/campus/seminar.jpeg" class="card-img-top" alt="Executive Seminar Suite" style="height: 180px; object-fit: cover;">
+                <div class="card-body p-3">
+                  <div class="d-flex justify-content-between align-items-center mb-2">
+                    <span class="badge bg-info text-dark font-heading">Hybrid Suite</span>
+                    <span class="text-info fw-bold small">150 Attendees</span>
+                  </div>
+                  <h5 class="fw-bold mb-1">Executive Seminar Suite C</h5>
+                  <p class="small text-secondary mb-2">Tiered executive seating equipped with tabletop push-to-talk microphones, dual interactive touchscreens, and Zoom Room hardware.</p>
+                  <span class="badge bg-surface-alt text-secondary border small">Ideal for Debates & Symposiums</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- =====================================================================
+             TAB 2: EVENT RULES & SAFETY
+             ===================================================================== -->
+        <div class="tab-pane fade" id="event-rules" role="tabpanel" aria-labelledby="rules-tab">
+          <div class="row g-4 mb-5">
+            <div class="col-lg-12">
+              <div class="p-4 bg-surface rounded border shadow-sm">
+                <h3 class="h4 fw-bold text-primary mb-3">
+                  <i class="fa-solid fa-gavel text-purple me-2"></i>FAST NUCES Institutional Event Regulations & Safety Codes
+                </h3>
+                <p class="text-secondary leading-relaxed">
+                  All extracurricular events held on FAST NUCES grounds operate under the institutional governance of the Provost’s Council and Campus Safety Directorate. Organizers are legally responsible for compliance.
+                </p>
+
+                <hr class="my-4 opacity-15">
+
+                <!-- Rule Section 1 -->
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <div class="d-flex gap-3">
+                      <div class="text-purple fs-3"><i class="fa-solid fa-list-ol"></i></div>
+                      <div>
+                        <h5 class="fw-bold mb-2">1. The Three-Stage Event Approval Procedure</h5>
+                        <p class="small text-secondary">
+                          Every proposal must follow the institutional workflow:
+                        </p>
+                        <ol class="small text-secondary ps-3">
+                          <li><strong>Initial Submission:</strong> Lead organizer submits the online Event Proposal Form at least 14 days prior.</li>
+                          <li><strong>Faculty Endorsement:</strong> The sponsoring department or Society Faculty Advisor signs off on academic relevance.</li>
+                          <li><strong>Final Security Clearance:</strong> Campus Safety validates guest credentials, noise permits, and fire code occupancy.</li>
+                        </ol>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="d-flex gap-3">
+                      <div class="text-coral fs-3"><i class="fa-solid fa-fire-extinguisher"></i></div>
+                      <div>
+                        <h5 class="fw-bold mb-2">2. Fire Safety & Emergency Evacuation</h5>
+                        <p class="small text-secondary">
+                          Maximum occupancy limits printed for each hall are enforced strictly by Campus Security officers.
+                        </p>
+                        <ul class="small text-secondary ps-3">
+                          <li>All emergency exits, corridors, and illuminated exit signs must remain 100% unobstructed.</li>
+                          <li>Open flames, uncertified pyrotechnics, fog machines containing toxic glycerin, and combustible paper decorations are strictly forbidden.</li>
+                          <li>Certified student safety marshals must be stationed at venue entry/exit checkpoints.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="d-flex gap-3">
+                      <div class="text-warning fs-3"><i class="fa-solid fa-volume-high"></i></div>
+                      <div>
+                        <h5 class="fw-bold mb-2">3. Acoustic Noise & Sound Curfew Policy</h5>
+                        <p class="small text-secondary">
+                          To protect campus study zones and residential halls:
+                        </p>
+                        <ul class="small text-secondary ps-3">
+                          <li>Sound pressure levels must not exceed <strong>85 dBA</strong> at outdoor amphitheater grounds.</li>
+                          <li>Outdoor musical performances must terminate by <strong>10:30 PM</strong> sharp on weekdays and <strong>11:00 PM</strong> on weekends.</li>
+                          <li>Bass reverberation near library study wings will trigger immediate cancellation of sound permits.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="d-flex gap-3">
+                      <div class="text-success fs-3"><i class="fa-solid fa-leaf"></i></div>
+                      <div>
+                        <h5 class="fw-bold mb-2">4. Zero-Waste Campus Cleanliness & Sustainability</h5>
+                        <p class="small text-secondary">
+                          FAST NUCES maintains a Gold Stars Green Campus rating:
+                        </p>
+                        <ul class="small text-secondary ps-3">
+                          <li>Single-use plastic bottles, styrofoam cups, and non-recyclable vinyl banners are prohibited.</li>
+                          <li>Organizers must coordinate compost and recycling bin placement with Campus Janitorial Services.</li>
+                          <li>A post-event cleanup inspection will be conducted within 2 hours of event conclusion. Failure to clean results in a fine charged to society funds.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="alert alert-info mt-4 mb-0 small d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-circle-exclamation fs-5 flex-shrink-0"></i>
+                  <span>Violations of the Campus Event Code will result in temporary suspension of student society charter privileges.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- =====================================================================
+             TAB 3: DOWNLOADABLE FORMS (FUNCTIONAL SAMPLE DOWNLOADS)
+             ===================================================================== -->
+        <div class="tab-pane fade" id="downloadable-forms" role="tabpanel" aria-labelledby="forms-tab">
+          <div class="row g-4 mb-5">
+            <div class="col-lg-12">
+              <div class="p-4 bg-surface rounded border shadow-sm mb-4">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+                  <div>
+                    <h3 class="h4 fw-bold text-primary mb-1">Official Student Event Documentation & Forms</h3>
+                    <p class="text-secondary small mb-0">
+                      Standardized PDF forms issued by the Directorate of Student Affairs for the 2026-2027 Academic Session.
+                    </p>
+                  </div>
+                  <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill font-monospace small">
+                    <i class="fa-solid fa-check-double me-1"></i> Validated Official Documents
+                  </span>
+                </div>
+              </div>
+
+              <!-- Form Item 1 -->
+              <div class="download-item-card">
+                <div class="download-info">
+                  <div class="download-icon">
+                    <i class="fa-regular fa-file-pdf"></i>
+                  </div>
+                  <div>
+                    <h4 class="download-title">FAST NUCES Official Event Proposal Form</h4>
+                    <div class="download-meta">
+                      <span>Doc Code: FAST-EPF-2026-v2</span> &bull; <span>File size: 1.2 KB (Official PDF)</span> &bull; <span>Academic Year 2026-27</span>
+                    </div>
+                    <div class="small text-secondary mt-1">Required for student societies and faculty organizing new campus events, detailing budget, timings, and faculty endorsements.</div>
+                  </div>
+                </div>
+                <a href="assets/documents/FAST_NUCES_Event_Proposal_Form.pdf" download="Fast-Event-Proposal-Form.pdf" class="btn btn-hiu-primary flex-shrink-0">
+                  <i class="fa-solid fa-download me-1"></i> Download PDF
+                </a>
+              </div>
+
+              <!-- Form Item 2 -->
+              <div class="download-item-card">
+                <div class="download-info">
+                  <div class="download-icon">
+                    <i class="fa-regular fa-file-pdf"></i>
+                  </div>
+                  <div>
+                    <h4 class="download-title">Campus Venue Reservation Application</h4>
+                    <div class="download-meta">
+                      <span>Doc Code: FAST-VRF-2026-v1</span> &bull; <span>File size: 1.1 KB (Official PDF)</span> &bull; <span>Facilities Dept</span>
+                    </div>
+                    <div class="small text-secondary mt-1">Official application to reserve auditoriums, amphitheaters, sports arenas, and executive seminar suites.</div>
+                  </div>
+                </div>
+                <a href="assets/documents/FAST_NUCES_Campus_Venue_Reservation_Form.pdf" download="Fast-Venue-Booking-Form.pdf" class="btn btn-hiu-primary flex-shrink-0">
+                  <i class="fa-solid fa-download me-1"></i> Download PDF
+                </a>
+              </div>
+
+              <!-- Form Item 3 -->
+              <div class="download-item-card">
+                <div class="download-info">
+                  <div class="download-icon">
+                    <i class="fa-regular fa-file-pdf"></i>
+                  </div>
+                  <div>
+                    <h4 class="download-title">University Event Permission & Security Clearance</h4>
+                    <div class="download-meta">
+                      <span>Doc Code: FAST-PCF-2026-v4</span> &bull; <span>File size: 1.1 KB (Official PDF)</span> &bull; <span>Campus Security</span>
+                    </div>
+                    <div class="small text-secondary mt-1">Mandatory clearance for external guest speakers, VIP dignitaries, and off-campus visitor vehicle parking passes.</div>
+                  </div>
+                </div>
+                <a href="assets/documents/FAST_NUCES_Event_Permission_Security_Clearance_Form.pdf" download="Fast-Event-Permission-Form.pdf" class="btn btn-hiu-primary flex-shrink-0">
+                  <i class="fa-solid fa-download me-1"></i> Download PDF
+                </a>
+              </div>
+
+              <!-- Form Item 4 -->
+              <div class="download-item-card">
+                <div class="download-info">
+                  <div class="download-icon">
+                    <i class="fa-regular fa-file-pdf"></i>
+                  </div>
+                  <div>
+                    <h4 class="download-title">AV & IT Equipment Requisition Form</h4>
+                    <div class="download-meta">
+                      <span>Doc Code: FAST-EQR-2026-v3</span> &bull; <span>File size: 1.1 KB (Official PDF)</span> &bull; <span>Media Operations Lab</span>
+                    </div>
+                    <div class="small text-secondary mt-1">Borrow wireless microphones, projectors, LED lighting kits, camera tripods, and live streaming equipment from the Campus Media Lab.</div>
+                  </div>
+                </div>
+                <a href="assets/documents/FAST_NUCES_AV_IT_Equipment_Requisition_Form.pdf" download="Fast-Equipment-Request-Form.pdf" class="btn btn-hiu-primary flex-shrink-0">
+                  <i class="fa-solid fa-download me-1"></i> Download PDF
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- =====================================================================
+             TAB 4: FREQUENTLY ASKED QUESTIONS (BOOTSTRAP ACCORDION)
+             ===================================================================== -->
+        <div class="tab-pane fade" id="faq" role="tabpanel" aria-labelledby="faq-tab">
+          <div class="row g-4 mb-5">
+            <div class="col-lg-12">
+              <div class="p-4 bg-surface rounded border shadow-sm mb-4">
+                <h3 class="h4 fw-bold text-primary mb-2">Frequently Asked Questions</h3>
+                <p class="text-secondary small mb-0">
+                  Answers to the most common inquiries regarding ticketing, cancellations, venue booking protocols, and student society leadership.
+                </p>
+              </div>
+
+              <div class="accordion" id="resourceFaqAccordion">
+
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                  <h4 class="accordion-header" id="faqHead1">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCol1" aria-expanded="true" aria-controls="faqCol1">
+                      <i class="fa-regular fa-circle-question text-purple me-2"></i> How do I register for an event, and is there any registration fee?
+                    </button>
+                  </h4>
+                  <div id="faqCol1" class="accordion-collapse collapse show" aria-labelledby="faqHead1" data-bs-parent="#resourceFaqAccordion">
+                    <div class="accordion-body">
+                      Registration for all university events on Campus Events Hub is 100% free for matriculated FAST NUCES students, faculty members, and staff. Simply navigate to the <a href="events.html" class="fw-bold">Upcoming Events</a> page, click "Register" on your desired event, enter your Student ID and university email, and your instant digital reference ticket will be issued.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                  <h4 class="accordion-header" id="faqHead2">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCol2" aria-expanded="false" aria-controls="faqCol2">
+                      <i class="fa-regular fa-circle-question text-purple me-2"></i> What if I register for an event but can no longer attend?
+                    </button>
+                  </h4>
+                  <div id="faqCol2" class="accordion-collapse collapse" aria-labelledby="faqHead2" data-bs-parent="#resourceFaqAccordion">
+                    <div class="accordion-body">
+                      We strongly encourage students who cannot attend to cancel their registration so another student on the waitlist can take the seat. You can view all your active tickets anytime by clicking the <strong>"My Tickets"</strong> button in the navigation bar and selecting "Cancel" on the ticket you wish to release.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                  <h4 class="accordion-header" id="faqHead3">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCol3" aria-expanded="false" aria-controls="faqCol3">
+                      <i class="fa-regular fa-circle-question text-purple me-2"></i> How far in advance must student societies submit event proposals?
+                    </button>
+                  </h4>
+                  <div id="faqCol3" class="accordion-collapse collapse" aria-labelledby="faqHead3" data-bs-parent="#resourceFaqAccordion">
+                    <div class="accordion-body">
+                      Small classroom workshops and internal society meetings require a minimum of <strong>7 working days</strong> notice. Major campus-wide galas, sports tournaments, and conferences utilizing the Grand Auditorium or Amphitheater require at least <strong>14 working days</strong> to coordinate audiovisual technicians, security details, and facilities setup.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="accordion-item">
+                  <h4 class="accordion-header" id="faqHead4">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCol4" aria-expanded="false" aria-controls="faqCol4">
+                      <i class="fa-regular fa-circle-question text-purple me-2"></i> Can an individual student propose an event without being in a society?
+                    </button>
+                  </h4>
+                  <div id="faqCol4" class="accordion-collapse collapse" aria-labelledby="faqHead4" data-bs-parent="#resourceFaqAccordion">
+                    <div class="accordion-body">
+                      Yes! Individual students with creative initiative may submit event proposals. However, you will need a sponsoring academic department or a faculty mentor to co-sign the permission form prior to venue reservation approval.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="accordion-item">
+                  <h4 class="accordion-header" id="faqHead5">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCol5" aria-expanded="false" aria-controls="faqCol5">
+                      <i class="fa-regular fa-circle-question text-purple me-2"></i> Do event participants receive certificates of attendance?
+                    </button>
+                  </h4>
+                  <div id="faqCol5" class="accordion-collapse collapse" aria-labelledby="faqHead5" data-bs-parent="#resourceFaqAccordion">
+                    <div class="accordion-body">
+                      All academic symposiums, technical hackathons, and certified career workshops provide official digital Certificates of Attendance signed by the Dean of Student Affairs. These certificates are automatically credited toward your FAST NUCES Co-Curricular Transcript (CCT).
+                    </div>
+                  </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="accordion-item">
+                  <h4 class="accordion-header" id="faqHead6">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCol6" aria-expanded="false" aria-controls="faqCol6">
+                      <i class="fa-regular fa-circle-question text-purple me-2"></i> How are external keynote speakers and VIP guests cleared for campus entry?
+                    </button>
+                  </h4>
+                  <div id="faqCol6" class="accordion-collapse collapse" aria-labelledby="faqHead6" data-bs-parent="#resourceFaqAccordion">
+                    <div class="accordion-body">
+                      Organizers must fill out Form <strong>FAST-PCF-2026-v4 (University Event Permission & Security Clearance)</strong> with guest identification, vehicle license numbers, and speaking topic summary at least 5 business days prior to arrival. Approved visitors receive an electronic gate-pass for security check-in.
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="hiu-footer">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Col 1: University Brand -->
+        <div class="col-lg-4 col-md-6">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="/home/saad/Downloads/iict_project/Website/images/logo.png" alt="FAST NUCES Logo" width="38" height="38">
+            <span class="fw-bold fs-5 text-white">FAST NUCES</span>
+          </div>
+          <p class="small text-secondary mb-3">
+            Campus Events Hub is the central institutional gateway for extracurricular discovery, hackathons, academic forums, student societies, and event reservations at FAST NUCES.
+          </p>
+          <div class="footer-disclaimer-box">
+            <i class="fa-solid fa-circle-info text-yellow me-1"></i>
+            
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right small"></i> Home</a></li>
+            <li><a href="news.html"><i class="fa-solid fa-chevron-right small"></i> Department News</a></li>
+            <li><a href="events.html"><i class="fa-solid fa-chevron-right small"></i> Upcoming Events</a></li>
+            <li><a href="societies.html"><i class="fa-solid fa-chevron-right small"></i> Clubs & Societies</a></li>
+            <li><a href="resources.html"><i class="fa-solid fa-chevron-right small"></i> Resource Center</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right small"></i> Contact & Proposals</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Event Categories -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h5>Categories</h5>
+          <ul class="footer-links">
+            <li><a href="events.html?category=academic"><i class="fa-solid fa-book-open small text-primary"></i> Academic</a></li>
+            <li><a href="events.html?category=cultural"><i class="fa-solid fa-palette small text-coral"></i> Cultural</a></li>
+            <li><a href="events.html?category=sports"><i class="fa-solid fa-medal small text-warning"></i> Sports</a></li>
+            <li><a href="events.html?category=career"><i class="fa-solid fa-briefcase small text-success"></i> Career & Jobs</a></li>
+            <li><a href="resources.html#faq"><i class="fa-solid fa-circle-question small"></i> Event FAQs</a></li>
+            <li><a href="resources.html#downloadable-forms"><i class="fa-solid fa-file-arrow-down small"></i> Official Forms</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact Info -->
+        <div class="col-lg-4 col-md-6">
+          <h5>Event Department</h5>
+          <ul class="footer-contact-info">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>FAST NUCES, Student Activity Center (SAC Suite 204), Main Campus</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <span>events@nu.edu.pk &nbsp;|&nbsp; info@nu.edu.pk</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <span>+1 (555) 349-2026 (Ext. 401)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-clock"></i>
+              <span>Office Hours: Mon–Fri, 08:30 AM – 05:30 PM</span>
+            </li>
+          </ul>
+
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/fast.isb.official/?hl=en" class="footer-social-btn" aria-label="FAST NUCES on Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://pk.linkedin.com/company/fastnuislamabadofficial" class="footer-social-btn" aria-label="FAST NUCES on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://x.com/FastNU_Official" class="footer-social-btn" aria-label="FAST NUCES on X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 FAST NUCES. All rights reserved.
+        </div>
+        <div class="d-flex gap-3">
+          <a href="resources.html#event-rules" class="text-secondary small">Campus Event Rules</a>
+          <a href="resources.html#venue-booking" class="text-secondary small">Venue Reservation</a>
+          <a href="contact.html" class="text-secondary small">Security Clearance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- "My Registrations" Vault Modal -->
+  <div class="modal fade" id="myRegistrationsModal" tabindex="-1" aria-labelledby="myRegModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="myRegModalLabel">
+            <i class="fa-solid fa-ticket-simple text-purple me-1"></i> My Registered Event Tickets
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="alert alert-info py-2 px-3 small d-flex align-items-center gap-2 mb-3">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>Showing confirmed registrations stored in this browser.</span>
+          </div>
+          <div id="myRegistrationsList"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-hiu-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/registration.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
