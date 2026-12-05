@@ -118,10 +118,9 @@ You can also double-click `index.html`. In VS Code, the **Live Server** extensio
 
 ## 👥 Team
 
-| Name | Roll No | GitHub |
-|---|---|---|
-| Saad Imdad | *your roll no* | [@saadcodes-in](https://github.com/saadcodes-in) |
-| *Partner name* | *roll no* | *link* |
+
+
+| Saad Imdad | [@saadcodes-in](https://github.com/saadcodes-in) 
 
 ## 🎓 Course
 
